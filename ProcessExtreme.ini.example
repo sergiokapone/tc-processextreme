@@ -1,0 +1,20 @@
+; ProcessExtreme settings. Copy to ProcessExtreme.ini next to the plugin, or use the "Settings" row in the plugin root.
+[ProcessExtreme]
+; RefreshMs=1000           how often the process table is sampled while the plugin is in use (250 - 60000); CPU % and I/O rates are averages over this interval
+; AutoRefresh=2            seconds (default 2); 0 = off; > 0 = the plugin refreshes the panel by itself (like the Task Manager) while you stay in it
+; CpuMode=total            total = percent of all cores (like Task Manager), core = percent of one core (like top: 800 % on 8 cores)
+; ReadCommandLines=1       read the command line of every process (Windows 8.1+)
+; ReadVersionInfo=1        read description and company from the program files (shown in the Description column)
+; ShowIdleProcess=1        show "System Idle Process" (its CPU % is the free CPU)
+; EnterAction=folder       folder = Enter on a process opens its folder (overview, environment, modules, threads, connections); info = shows the overview
+; DumpFolder=              where the folder dialog of "Create dump" starts (empty = Desktop)
+; SearchUrl=https://www.google.com/search?q=%s     "Search the web" in the Alt+Enter menu
+; DefaultColumns=1         the plugin's own column set on entering it
+; SettingsEntry=1          the "Settings" row in the root
+; Theme=auto               auto | light | dark
+; Language=auto            auto | uk | ru | en
+; Debug=0                  1 = ProcessExtreme.log (every listing with its time)
+
+; VirusTotalKey=         optional free API key from virustotal.com: "Check on VirusTotal" then shows the verdict at once (only the SHA-256 of the file is sent);
+;                        without a key the VirusTotal page of the file opens in the browser
+

@@ -1,0 +1,6 @@
+[plugininstall]
+description=ProcessExtreme - task manager (processes, services, connections, modules, threads)
+type=wfx
+file=ProcessExtreme.wfx
+defaultdir=ProcessExtreme
+version=1.0
