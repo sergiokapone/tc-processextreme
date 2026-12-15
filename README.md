@@ -14,11 +14,11 @@
 - **Settings**: the *Settings* row in the root, or right click → *Properties* on the plugin's folder.
 - Windows and messages in **English, Ukrainian and Russian** (follow Total Commander), light and dark theme, 32-bit and 64-bit, only system DLLs.
 
-Freeware. Version **1.0**. [Download](https://github.com/sergiokapone/tc-processextreme/releases/latest)
+Freeware. Version **1.0.1**. [Download](https://github.com/sergiokapone/tc-processextreme/releases/latest)
 
 ## Installation
 
-Open `ProcessExtreme-1.0.zip` in Total Commander and confirm. Then: Network Neighborhood (`\\\` in the command line) → *Task Manager*, or type `cd \\\Task Manager\`.
+Open `ProcessExtreme-1.0.1.zip` in Total Commander and confirm. Then: Network Neighborhood (`\\\` in the command line) → *Task Manager*, or type `cd \\\Task Manager\`.
 
 ## Settings
 

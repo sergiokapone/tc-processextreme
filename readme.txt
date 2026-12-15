@@ -1,4 +1,4 @@
-ProcessExtreme 1.0 - a task manager as a file system in Total Commander (replaces the old procView).
+ProcessExtreme 1.0.1 - a task manager as a file system in Total Commander (replaces the old procView).
 Freeware, see LICENSE.txt.
 
 Install: open the zip in Total Commander and press Enter. Then: Network Neighborhood > Task Manager.

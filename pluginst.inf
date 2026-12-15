@@ -3,4 +3,4 @@ description=ProcessExtreme - task manager (processes, services, connections, mod
 type=wfx
 file=ProcessExtreme.wfx
 defaultdir=ProcessExtreme
-version=1.0
+version=1.0.1
